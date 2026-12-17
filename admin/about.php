@@ -55,7 +55,7 @@ $head = array(
 	array(dol_buildpath('/zsubtotal/admin/zsubtotal_setup.php', 1), $langs->trans('Settings'), 'settings'),
 	array(dol_buildpath('/zsubtotal/admin/about.php', 1), $langs->trans('About'), 'about'),
 );
-print dol_get_fiche_head($head, 'about', $langs->trans('Module104510Name'), -1, 'fa-list-alt');
+print dol_get_fiche_head($head, 'about', $langs->trans('Module499315Name'), -1, 'fa-list-alt');
 
 $logoHtml = '<svg width="210" height="64" viewBox="0 0 210 64" xmlns="http://w3.org" role="img" aria-label="DIPPO">'
 	. '<defs><linearGradient id="dippoGradZsub" x1="0%" y1="0%" x2="100%" y2="100%">'
@@ -74,7 +74,7 @@ print '<div style="display:flex; align-items:center; justify-content:space-betwe
 print '<div>' . $logoHtml . '</div>';
 print '<div style="text-align:right;">';
 print '<span style="display:inline-block; padding:4px 12px; border-radius:999px; background:#eff6ff; color:#1d4ed8; font-weight:700; font-size:13px;">Version ' . dol_escape_htmltag($mod->version) . '</span>';
-print '<div class="opacitymedium" style="margin-top:6px; font-size:12.5px;">ID : 104510 (<code>zsubtotal</code>) · Licence GNU GPL v3 (Gratuit)</div>';
+print '<div class="opacitymedium" style="margin-top:6px; font-size:12.5px;">ID : 399315 (<code>zsubtotal</code>) · Licence GNU GPL v3 (Gratuit)</div>';
 print '</div></div>';
 
 print '<h2 style="margin-top:0; color:#0f172a;">zSubtotal — Titres, Sous-titres, Textes &amp; Sous-totaux automatiques</h2>';
