@@ -133,7 +133,7 @@ $head = array(
 	array(dol_buildpath('/zsubtotal/admin/zsubtotal_appearance.php', 1), 'Apparence', 'appearance'),
 	array(dol_buildpath('/zsubtotal/admin/about.php', 1), $langs->trans('About'), 'about'),
 );
-print dol_get_fiche_head($head, 'settings', $langs->trans('Module104510Name'), -1, 'fa-list-alt');
+print dol_get_fiche_head($head, 'settings', $langs->trans('Module399315Name'), -1, 'fa-list-alt');
 
 if (isModEnabled('subtotals')) {
 	print '<div class="warning">' . img_warning() . ' ' . $langs->trans('ZSubtotalNativeWarning') . '</div>';
