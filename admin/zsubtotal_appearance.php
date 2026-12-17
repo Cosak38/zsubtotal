@@ -91,7 +91,7 @@ $head = array(
 	array(dol_buildpath('/zsubtotal/admin/zsubtotal_appearance.php', 1), 'Apparence', 'appearance'),
 	array(dol_buildpath('/zsubtotal/admin/about.php', 1), $langs->trans('About'), 'about'),
 );
-print dol_get_fiche_head($head, 'appearance', $langs->trans('Module104510Name'), -1, 'fa-list-alt');
+print dol_get_fiche_head($head, 'appearance', $langs->trans('Module499315Name'), -1, 'fa-list-alt');
 
 print '<form method="POST" action="' . $_SERVER['PHP_SELF'] . '">';
 print '<input type="hidden" name="token" value="' . newToken() . '">';
