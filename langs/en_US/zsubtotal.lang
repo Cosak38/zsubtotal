@@ -3,8 +3,8 @@
 #
 # Module
 #
-Module499311Name = zSubTotal
-Module499311Desc = Simple sections and subtotals
+Module499315Name = zSubTotal
+Module499315Desc = Simple sections and subtotals
 ZSubtotalModuleDesc = Simple sections and subtotals for proposals and invoices
 ZSubtotalModuleDescLong = Add sections with a fully free title (displayed in bold) and an automatically computed subtotal in your proposals and invoices. One single level, no complex setup: a simple solution for simple users.
 
