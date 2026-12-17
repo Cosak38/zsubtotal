@@ -1,6 +1,6 @@
 # Fichier de langue français - Module zSubtotal (DIPPO)
-Module499311Name=zSubtotal — Titres, Sous-totaux & Textes
-Module499311Desc=Ajout rapide de titres, sous-totaux automatiques et blocs de texte libre sur vos documents.
+Module499315Name=zSubtotal — Titres, Sous-totaux & Textes
+Module499315Desc=Ajout rapide de titres, sous-totaux automatiques et blocs de texte libre sur vos documents.
 ZSubtotalModuleDesc=Ajout de titres, sous-totaux automatiques et textes libres sur tous vos documents.
 ZSubtotalModuleDescLong=Solution simple et gratuite développée par DIPPO pour structurer vos devis, commandes, factures, contrats, projets et interventions avec des titres, sous-totaux HT automatiques et textes libres.
 ZSubtotalSetup=Configuration du module zSubtotal
