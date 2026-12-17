@@ -1,0 +1,32 @@
+# Dolibarr language file - Source file is en_US - zsubtotal
+
+#
+# Module
+#
+Module499311Name = zSubTotal
+Module499311Desc = Simple sections and subtotals
+ZSubtotalModuleDesc = Simple sections and subtotals for proposals and invoices
+ZSubtotalModuleDescLong = Add sections with a fully free title (displayed in bold) and an automatically computed subtotal in your proposals and invoices. One single level, no complex setup: a simple solution for simple users.
+
+#
+# Setup
+#
+ZSubtotalSetup = zSubtotal module setup
+ZSubtotalEnablePropal = Enable sections on proposals
+ZSubtotalEnableFacture = Enable sections on invoices
+ZSubtotalNativeWarning = The native Dolibarr "Subtotals" module is also enabled. To avoid duplicated buttons and rendering, disable one of the two modules.
+ZSubtotalSetupInfo = Nothing else to configure: each section title is fully free text (editable anytime with the pencil icon) and the subtotal is computed automatically. Sections are managed on draft documents.
+
+#
+# Card
+#
+ZSubtotalAddSection = Add a section
+ZSubtotalSectionTitle = Section title
+ZSubtotalSectionTitlePlaceholder = E.g.: Hardware, Works, Chapter 1...
+ZSubtotalSectionTitleHelp = 100% free text title: type whatever you want, it will be shown in bold in the document and the PDF.
+ZSubtotalSectionAdded = Section added
+ZSubtotalSectionUpdated = Section title updated
+ZSubtotalSectionDeleted = Section deleted
+ZSubtotalConfirmDelete = Do you really want to delete this section (title only, product lines are kept)?
+ZSubtotalErrorTitle = Invalid or missing section title.
+ZSubtotalOf = Subtotal of %s:

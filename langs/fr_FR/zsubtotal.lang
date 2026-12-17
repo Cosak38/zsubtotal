@@ -1,0 +1,22 @@
+# Fichier de langue français - Module zSubtotal (DIPPO)
+Module499311Name=zSubtotal — Titres, Sous-totaux & Textes
+Module499311Desc=Ajout rapide de titres, sous-totaux automatiques et blocs de texte libre sur vos documents.
+ZSubtotalModuleDesc=Ajout de titres, sous-totaux automatiques et textes libres sur tous vos documents.
+ZSubtotalModuleDescLong=Solution simple et gratuite développée par DIPPO pour structurer vos devis, commandes, factures, contrats, projets et interventions avec des titres, sous-totaux HT automatiques et textes libres.
+ZSubtotalSetup=Configuration du module zSubtotal
+ZSubtotalNativeWarning=Attention : le module natif "Sous-totaux" (Subtotals) de Dolibarr est également activé. Désactivez-le pour éviter toute confusion d'affichage.
+ZSubtotalAddTitle=Ajouter un titre
+ZSubtotalAddSubtotal=Ajouter un sous-total
+ZSubtotalAddText=Ajouter un texte
+ZSubtotalModalTitleHeader=Ajouter un titre de section
+ZSubtotalModalTextHeader=Ajouter un texte libre
+ZSubtotalPromptTitle=Libellé du titre de section :
+ZSubtotalPromptText=Contenu du texte libre :
+ZSubtotalDefaultSubtotal=Sous-total
+ZSubtotalTitleAdded=Titre ajouté.
+ZSubtotalSubtotalAdded=Sous-total ajouté.
+ZSubtotalTextAdded=Texte ajouté.
+ZSubtotalSectionUpdated=Ligne mise à jour.
+ZSubtotalSectionDeleted=Ligne supprimée.
+ZSubtotalConfirmDelete=Êtes-vous sûr de vouloir supprimer cette ligne ?
+ZSubtotalErrorContent=Le contenu ne peut pas être vide.

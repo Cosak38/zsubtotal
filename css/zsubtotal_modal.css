@@ -1,0 +1,90 @@
+/* Copyright (C) 2026 DIPPO <contact@dippo.fr> - Licence GNU GPL v3
+ * Module zSubtotal : styles des pop-ups uniquement (Titre, Texte, édition).
+ * Structure en div + flex : aucune dépendance aux styles table/td des thèmes.
+ * Couleurs réglables dans Configuration du module -> onglet Apparence :
+ * elles sont posées en variables CSS par js/zsubtotal_modal.js, avec des
+ * valeurs de repli ici si le JS n'a rien posé. */
+.zst-modal-overlay {
+	position: fixed;
+	inset: 0;
+	/* Valeur maximale : certains menus de thèmes Dolibarr montent très haut en z-index */
+	z-index: 2147483000;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background: var(--zst-modal-backdrop, rgba(0, 0, 0, 0.4));
+	padding: 24px;
+}
+
+.zst-modal-box {
+	background: var(--zst-modal-body-bg, #ffffff);
+	max-width: 520px;
+	width: 100%;
+	border-radius: 10px;
+	overflow: hidden;
+	box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+}
+
+.zst-modal-box *,
+.zst-modal-box *::before,
+.zst-modal-box *::after {
+	box-sizing: border-box;
+}
+
+.zst-modal-header {
+	background: var(--zst-modal-header-bg, #0f4c81);
+	color: var(--zst-modal-header-text, #ffffff);
+	padding: 14px 18px;
+	text-align: left;
+	font-weight: 700;
+	font-size: 1.05em;
+}
+
+.zst-modal-body {
+	padding: 16px 18px;
+}
+
+.zst-modal-label {
+	display: block;
+	margin-bottom: 8px;
+	font-weight: 600;
+	color: inherit;
+}
+
+.zst-modal-field {
+	display: block;
+	width: 100%;
+	border: 1px solid var(--zst-modal-border, #e2e8f0);
+	border-radius: 6px;
+	padding: 8px 10px;
+	font: inherit;
+	color: inherit;
+	background: #ffffff;
+}
+
+textarea.zst-modal-field {
+	resize: vertical;
+	min-height: 120px;
+}
+
+.zst-modal-actions {
+	display: flex;
+	justify-content: center;
+	gap: 10px;
+	padding: 0 18px 16px 18px;
+}
+
+/* Les boutons gardent les classes natves Dolibarr (.button) ; on garantit
+ * seulement qu'ils restent côte à côte et prennent leur taille naturelle. */
+.zst-modal-actions .button {
+	display: inline-block;
+	width: auto;
+	float: none;
+}
+
+/* Éditeur enrichi du texte libre */
+.zst-modal-body .mce-container,
+.zst-modal-body .mce-tinymce {
+	border-radius: 6px;
+	overflow: hidden;
+}

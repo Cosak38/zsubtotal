@@ -1,0 +1,15 @@
+/* Copyright (C) 2026 DIPPO <contact@dippo.fr> - Licence GNU GPL v3
+ * Module zSubtotal : styles du tableau (lignes Titre/Sous-total/Texte et pad case à cocher).
+ * Les styles des pop-ups sont dans css/zsubtotal_modal.css (fichier séparé). */
+td.zst-desc {
+	vertical-align: middle;
+}
+
+td.zst-span {
+	padding: 0;
+}
+
+td.zst-checkpad {
+	padding: 0;
+	width: 24px;
+}
