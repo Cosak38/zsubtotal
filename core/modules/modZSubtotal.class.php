@@ -31,7 +31,7 @@ class modZSubtotal extends DolibarrModules
 		global $conf;
 
 		$this->db = $db;
-		$this->numero = 499311;
+		$this->numero = 499315;
 
 		$this->rights_class = 'zsubtotal';
 		$this->family = "DIPPO";
